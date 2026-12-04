@@ -137,6 +137,11 @@ namespace StarterAssets
 				//Don't multiply mouse input by Time.deltaTime
 				float deltaTimeMultiplier = _input.lookFromTouch ? Time.deltaTime : 1.0f;
 
+				#if ENABLE_INPUT_SYSTEM
+				if (_playerInput.currentControlScheme == "Gamepad")
+    				deltaTimeMultiplier = Time.deltaTime;
+				#endif
+
                 _cinemachineTargetPitch += _input.look.y * RotationSpeed * deltaTimeMultiplier;
 				_rotationVelocity = _input.look.x * RotationSpeed * deltaTimeMultiplier;
 
