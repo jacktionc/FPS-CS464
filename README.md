@@ -4,10 +4,10 @@ Follow the arrows through a first-person obstacle course, shoot the 14 zombie ta
 
 ## Play the game (no Unity needed)
 
-**Download:** [Platformer-CS464 for Windows](https://github.com/xsrichmond/Platformer-CS464/releases/latest)
+**Download:** [FPS-CS464 for Windows](https://github.com/jacktionc/FPS-CS464/releases/tag/v1.0.0)
 
 1. Download and unzip the file. Don't run it from inside the zip.
-2. Double-click `My project.exe`.
+2. Double-click `FPS_Demo.exe`.
 3. If Windows shows "Windows protected your PC", click **More info**, then **Run anyway**.
 
 Requires Windows 10 or 11 (64-bit). Controls are listed below. A short README is also included inside the zip.
